@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El retorno de aquel que atrap</title>
+    <link rel="icon" type="image/png" href="imagenes/icono_genshin.webp">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Three.js Import Map -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+</head>
+<body>
+    <!-- Pantalla de Carga -->
+    <div id="loading-screen">
+        <img src="imagenes/genshin-impact-logo-genshin-impact-icon-transparent-free-png-inicio.webp" alt="Genshin Logo">
+    </div>
+
+
+  <section class="hero-section"> 
+    <div class="logo-top-left">
+        <img src="imagenes/Song_of_.webp" alt="Logo">
+    </div>
+
+    <nav class="top-right-nav">
+        <div class="icon-buttons">
+            <!-- Btn 1: Noticias -->
+            <a href="https://genshin.hoyoverse.com/es/news" target="_blank" class="img-btn icon-small btn-1" title="Noticias"><img src="imagenes/1er_button_VER1.webp" alt="Noticias"></a>
+            <!-- Btn 2 -->
+            <a href="https://genshin.hoyoverse.com/es/character/list" target="_blank" class="img-btn icon-small btn-2" title="Personajes"><img src="imagenes/2do_button_VER1.webp" alt="Personajes"></a>
+            <!-- Btn 3 -->
+            <a href="https://genshin.hoyoverse.com/es/event/hoyofair2025" target="_blank" class="img-btn icon-small btn-3" title="Eventos"><img src="imagenes/3er_button_VER1.webp" alt="Eventos"></a>
+            <!-- Btn 4 -->
+            <a href="https://genshin.hoyoverse.com/es/home" target="_blank" class="img-btn icon-small btn-4" title="Visiones"><img src="imagenes/4to_button_VER1.webp" alt="Visiones"></a>
+            <!-- Btn 5: Página oficial -->
+            <a href="https://genshin.hoyoverse.com/es/home" target="_blank" class="img-btn text-btn btn-5">
+                <img src="imagenes/5to_button_VER1.webp" alt="5">
+                <span>Página oficial</span>
+            </a>
+        </div>
+        <!-- Btn 6: Canjear código -->
+        <a href="https://genshin.hoyoverse.com/es/gift" target="_blank" class="img-btn text-btn-2 btn-6">
+            <img src="imagenes/6to_button.webp" alt="Canjear">
+            <span>Canjear código</span>
+        </a>
+    </nav>
+
+    <div class="center-content">
+        <!-- Play: abre el tráiler en YouTube -->
+        <a href="https://youtu.be/_Q-i5CA0ogM" target="_blank" class="img-btn play-btn">
+            <img src="imagenes/icono_play_primera_seccion.webp" alt="Play">
+        </a>
+        <div class="main-title">
+            <img src="imagenes/El_retorno.webp" alt="Título Evento">
+        </div>
+        <a href="https://genshin.hoyoverse.com/es/download" target="_blank" class="img-btn download-btn">
+            <img src="imagenes/Descargar.png" alt="Descargar">
+        </a>
+        <!-- Scroll down: baja a la siguiente sección -->
+        <div class="scroll-down-btn" style="cursor:pointer;" onclick="document.querySelector('.characters-section').scrollIntoView({behavior:'smooth'})">
+        <img src="imagenes/Bajar_seccion.webp" alt="bajar">
+
+    </div>
+        
+    </div>
+
+
+    <div class="bottom-left-box">
+        <a href="https://genshin.hoyoverse.com/es/home" target="_blank" class="img-btn gift-btn">
+            <img src="imagenes/regalo_icono.webp" alt="Regalo">
+        </a>
+        <p class="gift-text">Beneficios para principiantes y viajeros que regresan</p>
+    </div>
+
+    <div class="rating-bottom-right">
+        <img src="imagenes/TEEB.png" alt="Rating">
+    </div>
+
+    
+
+
+    </section>
+
+    <section class="characters-section">
+    <div class="character-portrait">
+        <img src="imagenes/varka_completo.webp" alt="Personaje" id="main-portrait-img" style="transition: opacity 0.3s ease;">
+    </div>
+
+    <div class="col-nav">
+        <div class="nav-item" style="cursor:pointer;" onclick="document.querySelector('.hero-section').scrollIntoView({behavior: 'smooth'})">
+            <img src="imagenes/punto_desactivado.webp" class="dot" alt="">
+            <button class="text-link">Inicio</button>
+        </div>
+        <div class="nav-item active" style="cursor:pointer;" onclick="document.querySelector('.characters-section').scrollIntoView({behavior: 'smooth'})">
+            <img src="imagenes/punto_activado.webp" class="dot" alt="">
+            <button class="text-link active">Personajes y armas</button>
+        </div>
+        <div class="nav-item" style="cursor:pointer;" onclick="document.querySelector('.calendar-section').scrollIntoView({behavior: 'smooth'})">
+            <img src="imagenes/punto_desactivado.webp" class="dot" alt="">
+            <button class="text-link">Calendario de eventos</button>
+        </div>
+        <div class="scroll-arrow-container" style="cursor:pointer;" onclick="document.querySelector('.calendar-section').scrollIntoView({behavior: 'smooth'})">
+            <img src="imagenes/bajat.webp" alt="bajar" class="arrow-down">
+        </div>
+    </div>
+
+    <div class="col-info">
+        <div class="info_titulo">
+            <img src="imagenes/personajes y armas.webp" alt="PERSONAJES Y ARMAS">
+        </div>
+
+        <div class="char-header">
+            <img src="imagenes/VARKA.webp" alt="Varka con estrellas" class="name-asset">
+        </div>
+
+        <div class="interaction-row">
+            <a href="#" class="img-btn-audio">
+                <img src="imagenes/voice_icon.webp" alt="audio">
+            </a>
+            <a href="https://genshin-impact.fandom.com/es/wiki/Varka" target="_blank" class="btn-ver-mas">
+                <img src="imagenes/mas_info.webp" alt="Botón">
+                <span class="btn-text">Ver más</span>
+            </a>
+        </div>
+
+        <p class="description-text">
+            El Gran Maestro de los Caballeros de Favonius, así como el Caballero de Boreas que protege Mondstadt.
+        </p>
+
+        <a href="https://youtu.be/_Q-i5CA0ogM" target="_blank" class="video-link">
+            <div class="thumb-wrapper">
+                <img src="imagenes/miniatura.png" alt="Video" class="thumb-img">
+            </div>
+        </a>
+    </div>
+
+    <div class="col-spacer"></div>
+
+    <div class="col-actions">
+        <a href="#" class="img-btn action-round" id="btn-show-character">
+            <img src="imagenes/Icono_viajero.webp" alt="Icono Personaje">
+        </a>
+        <a href="#" class="img-btn action-round" id="btn-show-weapon">
+            <img src="imagenes/Icono_escudo.webp" alt="Icono Arma">
+        </a>
+    </div>
+</section>
+
+    <section class="calendar-section">
+    
+    <div class="top-right-actions">
+        <a href="#">iniciar sesión</a>
+        <a href="#" class="img-btn sm-icon"><img src="imagenes/1er_button_VER1.webp" alt="net"></a>
+        <a href="#" class="img-btn sm-icon"><img src="imagenes/2do_button_VER1.webp" alt="Compartir"></a>
+
+    </div>
+
+    <div class="col-nav-left">
+         <div class="nav-item" style="cursor:pointer;" onclick="document.querySelector('.hero-section').scrollIntoView({behavior: 'smooth'})">
+            <img src="imagenes/punto_desactivado.webp" class="dot" alt="">
+            <button class="text-link">Inicio</button>
+        </div>
+        <div class="nav-item" style="cursor:pointer;" onclick="document.querySelector('.characters-section').scrollIntoView({behavior: 'smooth'})">
+            <img src="imagenes/punto_desactivado.webp" class="dot" alt="">
+            <button class="text-link">Personajes y armas</button>
+        </div>
+        <div class="nav-item active" style="cursor:pointer;" onclick="document.querySelector('.calendar-section').scrollIntoView({behavior: 'smooth'})">
+            <img src="imagenes/punto_activado.webp" class="dot" alt="">
+            <button class="text-link active">Calendario de eventos</button>
+        </div>
+        
+        <div class="scroll-arrow-container" style="cursor:pointer;" onclick="document.querySelector('.vision-section').scrollIntoView({behavior: 'smooth'})">
+            <img src="imagenes/bajat.webp" alt="bajar" class="arrow-down">
+        </div>
+    </div>
+
+  <div class="main-calendar-container">
+    <img src="imagenes/calendario titulo.webp" alt="Calendario de Eventos" class="calendar-title-top">
+    
+    <a href="#" class="calendar-link-btn" id="open-calendar-modal">
+        <img src="imagenes/CALENDARIO_FINAL.png" alt="Calendario de Eventos" class="calendar-img">
+    </a>
+</div>
+
+</section>
+
+<!-- Modal Calendario Desactualizado -->
+<div id="calendar-modal" class="vision-modal hidden" style="position:fixed; top:0; left:0; width:100%; height:100%; z-index:9000;">
+    <div class="vision-modal-content" style="max-width:420px;">
+        <span class="close-modal-btn" id="close-calendar-modal">&times;</span>
+        <h3 id="calendar-modal-title" style="font-size:1.4rem; margin-bottom:15px; color:#333;">⚠️ Eventos desactualizados</h3>
+        <p style="color:#555; line-height:1.7; margin-bottom:25px;">Estos eventos están desactualizados.<br>¡Visita los eventos más actuales!</p>
+        <a href="https://genshin.hoyoverse.com/es/event/hoyofair2025" target="_blank" class="btn-ver-mas" style="display:inline-flex;">
+            <img src="imagenes/mas_info.webp" alt="Visitar">
+            <span class="btn-text">Visitar</span>
+        </a>
+    </div>
+</div>
+
+<section class="vision-section" id="vision-3d-container">
+    <div class="vision-title">
+        <div class="elements-row" id="elements-row"></div>
+    </div>
+    <div id="three-canvas-container"></div>
+
+    <!-- Botón Seleccionar -->
+    <a href="#" id="select-vision-btn" class="btn-ver-mas" style="position: absolute; bottom: 50px; left: 50%; transform: translateX(-50%); z-index: 10;">
+        <img src="imagenes/mas_info.webp" alt="Botón">
+        <span class="btn-text" style="font-family: 'HYWenHei-85W', sans-serif !important;">Seleccionar</span>
+    </a>
+
+    <!-- Modal de Información -->
+    <div id="vision-info-modal" class="vision-modal hidden">
+        <div class="vision-modal-content">
+            <span class="close-modal-btn" id="close-vision-modal">&times;</span>
+            <h3 id="modal-element-title">Anemo</h3>
+            <p id="modal-element-desc">Información del elemento...</p>
+        </div>
+    </div>
+</section>
+
+<footer class="footer-section">
+    <div class="language-icon-only">
+        <img src="imagenes/idioma.png" alt="Cambiar idioma">
+    </div>
+
+    <div class="footer-main">
+        <div class="footer-logo">
+            <img src="imagenes/LOGO_footer.png" alt="Logo Juego">
+        </div>
+        <nav class="footer-links">
+            <a href="#">Política de privacidad</a>
+            <a href="#">Términos de servicio</a>
+            <a href="#">Sobre Nosotros</a>
+            <a href="#">Contáctanos</a>
+            <a href="#">Centro de ayuda</a>
+        </nav>
+    </div>
+
+    <div class="footer-legal-container">         
+        <div class="rating-box">
+            <img src="imagenes/TEEB.png" alt="Clasificación ESRB" class="rating-img">
+        </div>
+        <div class="footer-description">
+            <p>"PlayStation Family Mark" and "PS5 logo" are registered trademarks or trademarks of Sony Interactive Entertainment Inc.</p>
+            <p>Epic, Epic Games, Epic Games Store, the Epic Games Store logo, and Epic Online Services are trademarks and/or registered trademarks of Epic Games.</p>
+        </div>
+    </div>
+
+    <div class="footer-hoyoverse">
+        <img src="imagenes/hoyoverse_titulo.png" alt="HoYoverse">
+    </div>
+
+    <div class="footer-copyright">
+        <p>Copyright © COGNOSPHERE. All Rights Reserved.</p>
+    </div>
+</footer>
+    <script type="module" src="vision3d.js"></script>
+
+    <script>
+        // --- PANTALLA DE CARGA ---
+        window.addEventListener('load', () => {
+            const loadingScreen = document.getElementById('loading-screen');
+            if (loadingScreen) {
+                setTimeout(() => {
+                    loadingScreen.classList.add('fade-out');
+                    setTimeout(() => {
+                        loadingScreen.style.display = 'none';
+                    }, 1000); 
+                }, 800);
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- MODAL CALENDARIO ---
+            const calendarModal = document.getElementById('calendar-modal');
+            const openCalendarBtn = document.getElementById('open-calendar-modal');
+            const closeCalendarBtn = document.getElementById('close-calendar-modal');
+
+            if (calendarModal && openCalendarBtn && closeCalendarBtn) {
+                openCalendarBtn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    calendarModal.classList.remove('hidden');
+                });
+
+                closeCalendarBtn.addEventListener('click', () => {
+                    calendarModal.classList.add('hidden');
+                });
+
+                calendarModal.addEventListener('click', (e) => {
+                    if (e.target === calendarModal) {
+                        calendarModal.classList.add('hidden');
+                    }
+                });
+            }
+
+            // --- INTERACCIÓN PERSONAJES (VARKA) ---
+            const portraitImg = document.getElementById('main-portrait-img');
+            const btnChar = document.getElementById('btn-show-character');
+            const btnWeapon = document.getElementById('btn-show-weapon');
+
+            if (portraitImg && btnChar && btnWeapon) {
+                btnChar.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    portraitImg.style.opacity = 0;
+                    setTimeout(() => {
+                        portraitImg.src = 'imagenes/varka_completo.webp';
+                        portraitImg.classList.remove('weapon-view');
+                        portraitImg.style.opacity = 1;
+                    }, 300);
+                });
+
+                btnWeapon.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    portraitImg.style.opacity = 0;
+                    setTimeout(() => {
+                        portraitImg.src = 'imagenes/arma-varka.webp';
+                        portraitImg.classList.add('weapon-view');
+                        portraitImg.style.opacity = 1;
+                    }, 300);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+    
+    
